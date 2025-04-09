@@ -21,3 +21,4 @@ Trello:
 https://trello.com/b/95dh7BS4/bear-fitness
 
 Group Repo:
+https://github.com/Cbeck23/BearFitness.git
