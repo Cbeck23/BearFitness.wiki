@@ -1,0 +1,23 @@
+Welcome to the BearFitness wiki!
+
+Group Name: BearFitness
+
+Roles:
+Project Manager: Caleb Beckering
+Quality Assurance Engineer: Chandler Radcliffe
+Requirements Engineer: Joseph Wang
+Project Librarian: Zack Govin
+Design Engineer: Lauren Sanchez
+
+Use Cases:
+Caleb: 1,2,3
+Lauren: 4,5,6,17,18
+Zack: 7,8,9
+Joseph: 10,13,14
+Chandler: 12,15,16
+(Gaps are Owen's old use cases)
+
+Trello:
+https://trello.com/b/95dh7BS4/bear-fitness
+
+Group Repo:
