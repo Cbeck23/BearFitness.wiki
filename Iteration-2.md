@@ -2,8 +2,13 @@
 
 Status Summary: [Status.pdf](https://github.com/user-attachments/files/19699086/Status.pdf)
 
+----------------
 Analysis/Design Documents:
+
 Design Class Diagram: https://baylor.box.com/s/0tyufkqo4nbjz3wwbisd8g6clsbg9d8h
+
 Operation Contracts: https://baylor.box.com/s/ibx5kk0x6opmuvz3jyxtpy941g3mchcm
+
 SDs: https://baylor.box.com/s/rfkt3o765zrtfx1876vl3g00p1pk3jid
+
 Domain Model: 
