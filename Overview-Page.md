@@ -22,3 +22,6 @@ https://trello.com/b/95dh7BS4/bear-fitness
 
 Group Repo:
 https://github.com/Cbeck23/BearFitness.git
+
+Iteration 2 Deliverable PDF:
+[Iteration 2 PDF.pdf](https://github.com/user-attachments/files/19699032/Iteration.2.PDF.pdf)
