@@ -11,4 +11,4 @@ Operation Contracts: https://baylor.box.com/s/ibx5kk0x6opmuvz3jyxtpy941g3mchcm
 
 SDs: https://baylor.box.com/s/rfkt3o765zrtfx1876vl3g00p1pk3jid
 
-Domain Model: 
+Domain Model: https://baylor.box.com/s/j1c9gf2p0qmk4fhlj8qwketmlhba1zhm
