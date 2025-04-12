@@ -1,4 +1,4 @@
-[Iteration 2 Sample Walkthrough](https://youtu.be/RIJkXW0yepw)
+Video: [Iteration 2 Sample Walkthrough](https://youtu.be/RIJkXW0yepw)
 
 Status Summary: [Status.pdf](https://github.com/user-attachments/files/19717693/Status.pdf)
 
