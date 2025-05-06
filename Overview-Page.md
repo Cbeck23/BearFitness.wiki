@@ -45,5 +45,5 @@ Iteration 2 Deliverable PDF:
 
 Walkthroughs
 
-Admin functions (Use Case 3), Creating Classes/Plans (Use Case ), Signing Up and Attending Classes and Plans
+Admin functions (Use Cases 3,5), Creating Classes/Plans (Use Case 4,6,7), Signing Up and Attending Classes and Plans
 https://vimeo.com/1081985016/b0d5b595c9?share=copy
