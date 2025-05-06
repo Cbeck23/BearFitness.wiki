@@ -40,3 +40,10 @@ https://github.com/Cbeck23/BearFitness.git
 
 Iteration 2 Deliverable PDF:
 [Iteration 2 PDF.pdf](https://github.com/user-attachments/files/19699032/Iteration.2.PDF.pdf)
+
+--------------
+
+Walkthroughs
+
+Admin functions (Use Case 3), Creating Classes/Plans (Use Case ), Signing Up and Attending Classes and Plans
+https://vimeo.com/1081985016/b0d5b595c9?share=copy
