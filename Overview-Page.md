@@ -47,3 +47,6 @@ Walkthroughs
 
 Admin functions (Use Cases 3,5), Creating Classes/Plans (Use Case 4,6,7), Signing Up and Attending Classes and Plans
 https://vimeo.com/1081985016/b0d5b595c9?share=copy
+
+Trainer Functions (Use Cases 1,2, 7) 
+https://drive.google.com/file/d/1b-E2uu1n9MO1AvEji57H4ggLBOhNhk3R/view?usp=sharing
